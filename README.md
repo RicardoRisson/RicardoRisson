@@ -80,5 +80,5 @@ bibliometric analysis, supporting SciELO, arXiv and OpenAlex.
 ---
 
 <p align="center">
-  <sub>Curiosity is a good starting point.</sub>
+  <sub>He is a man of intelligence, but to act sensibly, intelligence is not enough - Fyodor Dostoyevsky</sub>
 </p>
