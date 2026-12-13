@@ -74,7 +74,7 @@ bibliometric analysis, supporting SciELO, arXiv and OpenAlex.
 ### GitHub activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoRisson&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
+  <img width="100%" src="https://gitshine.com/graph?username=RicardoRisson&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
 </p>
 
 ---
