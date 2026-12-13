@@ -77,12 +77,6 @@ bibliometric analysis, supporting SciELO, arXiv and OpenAlex.
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoRisson&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RicardoRisson/RicardoRisson/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RicardoRisson/RicardoRisson/output/github-snake.svg"/>
-  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/RicardoRisson/RicardoRisson/output/github-snake.svg"/>
-</picture>
-
 ---
 
 <p align="center">
